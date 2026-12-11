@@ -208,11 +208,11 @@ export default function Edit( { attributes, clientId, setAttributes } ) {
 										? __(
 												'Replace poster',
 												'marctv-3d-model-embed-block'
-										  )
+											)
 										: __(
 												'Select poster',
 												'marctv-3d-model-embed-block'
-										  ),
+											),
 									open,
 									'secondary'
 								)
